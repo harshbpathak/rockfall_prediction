@@ -81,7 +81,6 @@ const LandingPage: React.FC = () => {
                   Comprehensive dashboard for mine managers with full access to analytics, 
                   historical data, and system management.
                 </p>
-                
                 <div className="space-y-3 mb-8">
                   {[
                     '3D DEM Visualization',
@@ -121,8 +120,10 @@ const LandingPage: React.FC = () => {
                   Worker Portal
                 </h3>
                 <p className={`${isDark ? 'text-gray-300' : 'text-gray-600'} mb-8`}>
-                  Simplified interface for field workers with essential safety information 
+                  Simplified interface for field workers and citizens with essential safety information 
                   and real-time alerts.
+
+                  
                 </p>
                 
                 <div className="space-y-3 mb-8">
